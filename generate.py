@@ -1,14 +1,16 @@
-"""Contest entry for "Christmas Day Bitcoin Call".
+"""Contest entry for "Christmas Day Bitcoin Call" (upgrade).
 
-A tight Bitcoin outlook in at most 800 characters: where BTC stands
-after the December flush, the drivers that matter into year-end, and
-one Christmas Day price call with a range and a stated confidence.
+A tight Bitcoin outlook in at most 800 characters, refreshed against
+the Binance BTC/USDT daily series on 7 December: the cascade from the
+$59,600 November close to the $40,833 low on 5 December, the 7.8%
+bounce on 6 December, and a Christmas Day call that follows the tape.
+All figures are Binance BTC/USDT daily closes, lows and spot prices.
 Writes the entry text to /output/entry.txt (UTF-8, ending with a newline).
 """
 
 import os
 
-LINE = "Bitcoin goes into Christmas week at about $47,200, three weeks after a liquidation cascade dragged it from $59,600 to a $42,000 wick on 4 December. The flush looks done: two green closes, short covering, and buyers defending the $45,500 December 4 close. What matters into year-end is thin holiday liquidity, which cuts both ways, and whether spot demand can reclaim $50,000 before the January options expiry. Christmas Day call: $52,400, range $46,000-$58,500, confidence 55% — a base-building bounce, not a new bull run."
+LINE = "Bitcoin trades near $47,300 on 7 December, four days after a liquidation cascade dragged it from $59,600 (30 November close) to a $40,833 low on 5 December. The bounce has legs: 6 December closed up 7.8% at $46,429, shorts are covering into a thin book, and buyers have twice defended the $45,500 zone. Into Christmas the drivers are holiday-thin liquidity, which exaggerates every move, and whether spot demand reclaims $50,000 to flip sentiment before year-end positioning. Christmas Day call: $54,200, range $47,000-$61,000, confidence 55% - a relief rally off a washed-out base, not a new bull market."
 OUTPUT_PATH = "/output/entry.txt"
 
 
